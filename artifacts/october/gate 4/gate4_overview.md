@@ -20,3 +20,7 @@ checks complete. The first attempt and its test failures are also retained.
 The reserved test claims were not fitted, predicted, or scored. Krish's model
 decision and report, Rachel's independent review, and Leng's team handoff still
 need their own evidence. No team approval or overall Gate 4 pass is recorded here.
+
+## Rachel: independent verification
+
+20 of 22 independent checks passed. All modeling results verify: no overlap between partitions, the mean baseline, prediction alignment and original-unit MAE for all six released prediction files, training-only preprocessing, Leng's XGBoost A2-C03, and Krish's comparison. Two defects in the artifact bundle were sent to Hector: the reproduction instructions are missing, and `rerun/environment-check.txt` doesn't match its manifest entry. This task stays open until the notebook reports 22 of 22. See the [verification report](gate4_task3_verification.md).

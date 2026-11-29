@@ -1,0 +1,30 @@
+{
+  "reviewer": "Rachel Cheung",
+  "checks": 22,
+  "passed": 20,
+  "defects": [
+    {
+      "owner": "Hector",
+      "check": "Every bundle file exists",
+      "detail": "docs/october_gate4_reproduction.md"
+    },
+    {
+      "owner": "Hector",
+      "check": "Every bundle file matches its recorded SHA-256",
+      "detail": "artifacts/october/gate 4/rerun/environment-check.txt"
+    }
+  ],
+  "notes": [
+    "Exact XGBoost reproduction needs a Mac; a Linux refit gave MAE 1167.52 vs 1167.52."
+  ],
+  "independent_mae": {
+    "Mean baseline": 1959.6309163876394,
+    "Median baseline": 1802.7938540781647,
+    "Ridge GLM": 1250.4533331280988,
+    "XGBoost A2-C03": 1167.515313650092,
+    "XGBoost A2-C06": 1166.6811041916615,
+    "XGBoost A2-C03 (Gate 4 rerun)": 1167.515313650092
+  },
+  "test_targets_read": 0,
+  "test_predictions_made": 0
+}

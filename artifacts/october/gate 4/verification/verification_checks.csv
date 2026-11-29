@@ -1,0 +1,23 @@
+check,passed,owner,detail
+"Training, validation and test share no claims",True,Krish,
+CV folds use training claims only,True,Rachel,
+"XGBoost CV predictions use training claims only, with the saved folds",True,Leng,
+"Gate 2 mean baseline: constant = training mean, used for every claim, MAE recomputes",True,Krish,"mean 3038.30, MAE 1959.63"
+"Gate 4 rerun mean baseline: constant = training mean, used for every claim, MAE recomputes",True,Hector,"mean 3038.30, MAE 1959.63"
+"Mean baseline: one prediction per validation claim, in loss units, MAE recomputes",True,Krish,MAE 1959.63
+"Median baseline: one prediction per validation claim, in loss units, MAE recomputes",True,Krish,MAE 1802.79
+"Ridge GLM: one prediction per validation claim, in loss units, MAE recomputes",True,Hector,MAE 1250.45
+"XGBoost A2-C03: one prediction per validation claim, in loss units, MAE recomputes",True,Leng,MAE 1167.52
+"XGBoost A2-C06: one prediction per validation claim, in loss units, MAE recomputes",True,Leng,MAE 1166.68
+"XGBoost A2-C03 (Gate 4 rerun): one prediction per validation claim, in loss units, MAE recomputes",True,Hector,MAE 1167.52
+Saved preprocessing matches training-only values,True,Leng,
+Saved preprocessing differs from values that include validation,True,Leng,10 fields would differ
+Saved model reproduces the released predictions,True,Leng,
+Refit samples the same rows and makes the same first split,True,Leng,"112,721 rows, cat80"
+Refit performs equivalently and leads to the same decision,True,Leng,refit 1167.52 vs released 1167.52
+Krish's table: changes vs both baselines recompute,True,Krish,
+Retained XGBoost beats both baselines and the GLM (by 82.94),True,Krish,
+"A2-C06 correctly not kept (training CV MAE got worse, not 1.0 better)",True,Leng,change +0.41
+"High-loss slice matches Krish's report (1,403 claims, MAE 5,137.64)",True,Krish,"1403 claims, MAE 5137.64"
+Every bundle file exists,False,Hector,docs/october_gate4_reproduction.md
+Every bundle file matches its recorded SHA-256,False,Hector,artifacts/october/gate 4/rerun/environment-check.txt
