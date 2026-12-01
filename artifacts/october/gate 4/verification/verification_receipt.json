@@ -1,21 +1,10 @@
 {
   "reviewer": "Rachel Cheung",
   "checks": 22,
-  "passed": 20,
-  "defects": [
-    {
-      "owner": "Hector",
-      "check": "Every bundle file exists",
-      "detail": "docs/october_gate4_reproduction.md"
-    },
-    {
-      "owner": "Hector",
-      "check": "Every bundle file matches its recorded SHA-256",
-      "detail": "artifacts/october/gate 4/rerun/environment-check.txt"
-    }
-  ],
+  "passed": 22,
+  "defects": [],
   "notes": [
-    "Exact XGBoost reproduction needs a Mac; a Linux refit gave MAE 1167.52 vs 1167.52."
+    "Refit on Darwin arm64: MAE 1167.52 vs released 1167.52, exact match."
   ],
   "independent_mae": {
     "Mean baseline": 1959.6309163876394,

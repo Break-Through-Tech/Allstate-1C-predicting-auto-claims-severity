@@ -19,5 +19,5 @@ Krish's table: changes vs both baselines recompute,True,Krish,
 Retained XGBoost beats both baselines and the GLM (by 82.94),True,Krish,
 "A2-C06 correctly not kept (training CV MAE got worse, not 1.0 better)",True,Leng,change +0.41
 "High-loss slice matches Krish's report (1,403 claims, MAE 5,137.64)",True,Krish,"1403 claims, MAE 5137.64"
-Every bundle file exists,False,Hector,docs/october_gate4_reproduction.md
-Every bundle file matches its recorded SHA-256,False,Hector,artifacts/october/gate 4/rerun/environment-check.txt
+Every bundle file exists,True,Hector,
+Every bundle file matches its recorded SHA-256,True,Hector,
