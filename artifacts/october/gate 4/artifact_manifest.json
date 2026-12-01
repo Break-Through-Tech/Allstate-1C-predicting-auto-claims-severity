@@ -749,8 +749,8 @@
     },
     {
       "path": "artifacts/october/gate 4/rerun/environment-check.txt",
-      "bytes": 302,
-      "sha256": "f85aac3069e69d0c25b2f06e1c340d02308863830394722e1dada1fcaafa607b"
+      "bytes": 29,
+      "sha256": "9bc9eff87ccde9a897a86ea3cf9096facadba3cc998bc2b74cc3d856cf1cc971"
     },
     {
       "path": "artifacts/october/gate 4/rerun/environment-freeze.txt",
@@ -969,8 +969,8 @@
     },
     {
       "path": "docs/october_gate4_reproduction.md",
-      "bytes": 8502,
-      "sha256": "c3ce80372d65dbd5e6998faf6c3ea8159e45f73e1d69dd9039c8f71362f79d3d"
+      "bytes": 8344,
+      "sha256": "be117bf8e74821d1fc263891eff7ce67d52fd99192c5873e042be1cb539c69ed"
     },
     {
       "path": "docs/october_model_comparison_guide.md",
