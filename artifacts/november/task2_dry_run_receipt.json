@@ -1,0 +1,19 @@
+{
+  "owner": "Rachel Cheung",
+  "issue": "#60",
+  "created_by": "notebooks/nov_task2_test_scoring_dry_run.ipynb",
+  "frozen_inputs_sha256": {
+    "data/allstate_claims_data.csv": "74037cb248a1064e4d578692a4f4e5d8492ed1b2033daf643496e1b68b14ae03",
+    "artifacts/october/gate 1/october_partition_manifest.csv": "18e69673953fa61cbbabdd0421e83d31bd46b6f93356a2227793c6013e0850f1",
+    "artifacts/october/gate 2/cv_folds/october_cv_folds.csv": "82fb7f3d9899af71a61f3e3f1b0117f88ac97b0255070253fd8190ec2c7bfcd1",
+    "artifacts/october/gate 2/approach1_glm_config.json": "f87decbdb5b94c4992d36f3f3e6e18c6f644b6e898ec23b958c6837a669fdab4",
+    "artifacts/october/gate 2/baselines/baselines-20261025T034742Z-0e9ea822/baseline_run_receipt.json": "f36b4196b6380906833e99daa87d64c38f2c2ee9f1573051606c52470fc5f007",
+    "artifacts/october/gate 3/runs/xgboost-task4/initial_model.json": "ba3aa4addc9092bf7d0cd6b66b779d0d4836093f9c3c3330c2f313c4bfbd91de",
+    "artifacts/october/gate 3/runs/xgboost-task4/initial_preprocessing.json": "dfef502c313b34aff97d76aae44f96c19c942c5bdf4179e922b3b0a9a99b5f20",
+    "artifacts/october/gate 3/runs/xgboost-task4/run_receipt.json": "2c8c463e1ea5292f9b2ebaf0e41202e825ce40b4f26801e34dbf606426a8439a"
+  },
+  "checks": 17,
+  "passed": 17,
+  "real_test_targets_read": 0,
+  "truth_used": "synthetic lognormal values (seed 0)"
+}
