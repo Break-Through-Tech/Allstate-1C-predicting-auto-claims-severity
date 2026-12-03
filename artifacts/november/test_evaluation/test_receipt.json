@@ -1,0 +1,34 @@
+{
+  "owner": "Rachel Cheung",
+  "issue": "#60",
+  "plan": "artifacts/november/task2_evaluation_plan.md",
+  "created_by": "notebooks/nov_task2_test_evaluation.ipynb",
+  "run_utc": "2026-12-03T00:33:19+00:00",
+  "environment": {
+    "platform": "Darwin arm64",
+    "python": "3.13.16",
+    "pandas": "2.3.2",
+    "numpy": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "xgboost": "3.1.1"
+  },
+  "frozen_inputs_sha256": {
+    "data/allstate_claims_data.csv": "74037cb248a1064e4d578692a4f4e5d8492ed1b2033daf643496e1b68b14ae03",
+    "artifacts/october/gate 1/october_partition_manifest.csv": "18e69673953fa61cbbabdd0421e83d31bd46b6f93356a2227793c6013e0850f1",
+    "artifacts/october/gate 2/cv_folds/october_cv_folds.csv": "82fb7f3d9899af71a61f3e3f1b0117f88ac97b0255070253fd8190ec2c7bfcd1",
+    "artifacts/october/gate 2/approach1_glm_config.json": "f87decbdb5b94c4992d36f3f3e6e18c6f644b6e898ec23b958c6837a669fdab4",
+    "artifacts/october/gate 2/baselines/baselines-20261025T034742Z-0e9ea822/baseline_run_receipt.json": "f36b4196b6380906833e99daa87d64c38f2c2ee9f1573051606c52470fc5f007",
+    "artifacts/october/gate 3/runs/xgboost-task4/initial_model.json": "ba3aa4addc9092bf7d0cd6b66b779d0d4836093f9c3c3330c2f313c4bfbd91de",
+    "artifacts/october/gate 3/runs/xgboost-task4/initial_preprocessing.json": "dfef502c313b34aff97d76aae44f96c19c942c5bdf4179e922b3b0a9a99b5f20",
+    "artifacts/october/gate 3/runs/xgboost-task4/run_receipt.json": "2c8c463e1ea5292f9b2ebaf0e41202e825ce40b4f26801e34dbf606426a8439a"
+  },
+  "prediction_files_sha256": {
+    "xgboost_a2_c03_test_predictions.csv": "65c22783ec3889a62b5bb374c679c5e2931c068999993b417cb6db9e547e6fb1",
+    "ridge_glm_test_predictions.csv": "f2e3e6051ce99d7c0b72d4da65f01a93354044c6301ec11fa7da698c8aeb5bf5",
+    "training_mean_test_predictions.csv": "bd6142323233959f006a8f9d4a05890e6fc67b1c64844b12b81dce509b277809",
+    "training_median_test_predictions.csv": "bb24e4cf429f466df50412676088d0829ac6e36cf8c5bc5544dae6671e09a155"
+  },
+  "test_claims": 18832,
+  "times_test_scored": 1,
+  "changes_after_seeing_results": "none"
+}

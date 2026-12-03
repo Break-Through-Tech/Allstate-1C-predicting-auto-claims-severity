@@ -1,0 +1,9 @@
+{
+  "issue": "#61",
+  "created_by": "notebooks/nov_task2_test_rescore.ipynb",
+  "run_by": "Rachel Cheung, on Krish's behalf with his agreement (not a separate person from the test run)",
+  "run_utc": "2026-12-03T00:34:33+00:00",
+  "checked": "prediction file hashes vs test_receipt.json; all scores recomputed by pandas merge on claim ID",
+  "max_score_difference": 1.8189894035458565e-12,
+  "result": "MATCH"
+}
