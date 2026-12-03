@@ -2,7 +2,7 @@
 
 Prepared for the Allstate 1C team by Gechleng Lim (Leng), November 29, 2026, for [issue #49][task49]. This is the original schedule's **November handoff**: close October modeling and carry its evidence into the existing final evaluation and presentation tasks. No additional modeling phase is proposed.
 
-**Review status: Leng reviewed and approved the two documentation deliverables for submission; October Gate 4 remains open.** Retain XGBoost **A2-C03, depth 7**, as the technical recommendation, pending the actual team decision. Open teammate PRs, conditional reproduction and independent recheck remain outstanding. The [decision and sign-off record](gate4_signoff.md) is pending; this handoff does not authorize reserved-test evaluation.
+**Review status: Leng reviewed and approved the two documentation deliverables for submission; October Gate 4 remains open.** Retain XGBoost **A2-C03, depth 7**, as the technical recommendation, pending the actual team decision. PRs #69–#71 were merged December 1 (main `e3ce886838cbef27c1b4c1ca492e72d18e0d52b7`) and Rachel's integrated recheck passed 22/22 (updated December 2 by Rachel, with Leng's agreement); the conditional reproduction remains outstanding. The [decision and sign-off record](gate4_signoff.md) is pending; this handoff does not authorize reserved-test evaluation.
 
 ## Results and retained candidate
 
@@ -36,8 +36,8 @@ This worktree starts at `bff9e87918062639592bdfc385b59dd7b8d6c28f`, with PRs #67
 | Retained artifacts | [Retained model manifest](../gate%203/xgboost_results_20261112/retained_model_manifest.json): use `initial_model.json`, `initial_preprocessing.json`, `initial_validation_predictions.csv` in `gate 3/runs/xgboost-task4/`. The `final_*` files belong to rejected depth 8 |
 | Campaign and iteration | [Run receipt](../gate%203/runs/xgboost-task4/run_receipt.json), [experiment record](../gate%203/approach2_xgboost_record.md), [scoped readiness decision](../gate%203/xgboost_readiness_decision_20261112.md); run `xgboost-task4-20261112T071650.896576Z`, 30 CV fits, two refits, no failed fits; elapsed approximately 4m55s |
 | Clean rerun bundle | [Existing artifact manifest](artifact_manifest.json), [receipt](rerun/reproduction_receipt.json), [source snapshot](source_snapshot.bundle); bundle `october-gate4-hector-20261122-v1`, base `692dd8f77fbea881a0640da5f7adae1083ea6178`, rerun snapshot `aeee7320e3283d7254684eabdf20ba95b28b9f8b`; reproduction instructions are in pending [PR #71][reproduction] |
-| Overall decision and report | Krish's [candidate decision][decision] and [October report][report], pinned to PR #69 head `0f2d728e574075b03c90be425a19e4c5f135df66`; not yet on main |
-| Independent verification | Rachel's [review][review] and [receipt][reviewreceipt], pinned to PR #70 head `85364958b8e73d4a2a63c6fc42afd9963282017b`; saved result 20/22, integrated recheck pending |
+| Overall decision and report | Krish's [candidate decision][decision] and [October report][report], pinned to PR #69 head `0f2d728e574075b03c90be425a19e4c5f135df66`; merged to main December 1 |
+| Independent verification | Rachel's [review][review] and [receipt][reviewreceipt], pinned to PR #70 head `85364958b8e73d4a2a63c6fc42afd9963282017b`; integrated recheck complete December 1: **22/22** on main `e3ce886838cbef27c1b4c1ca492e72d18e0d52b7` |
 
 XGBoost A2-C03 uses 300 trees, learning rate 0.05, depth 7, seed 42, four threads, native categorical handling, rare threshold 30, identity target, `reg:absoluteerror`, histogram trees, `subsample=0.8`, `colsample_bytree=0.8`, and no early stopping. Full settings and stage environments are in the config and receipt. All learned preprocessing was fitted inside each training fold; validation releases used the full-training fitted preprocessing. The completed 5+1 campaign's budget and deadline do not authorize further fits.
 
@@ -63,14 +63,16 @@ The [Gate 1 recorded Advisor correspondence](../gate%201/gate1_signoff.md) ident
 
 ## Outstanding integration and risk decisions
 
+**Update, December 2:** #69, #70 and #71 were merged December 1 (main `e3ce886838cbef27c1b4c1ca492e72d18e0d52b7`), and Rachel's integrated recheck passed 22/22. The rest of this paragraph is the November 29 status.
+
 GitHub status rechecked during the November 29 pre-commit audit: #67 and #68 merged; **[#69][pr69], [#70][pr70] and [#71][pr71] open**, at the pinned heads listed above, with no submitted reviews or issue discussion comments. Hector reports 221/221 bundle checks and 22/22 combined verification after #71; those are not Rachel's integrated acceptance. Suggested review sequence is #71 and #69, then #70 and Rachel's recheck; no teammate changes have been merged here.
 
 | Outstanding item | Needed before claiming completion | Proposed contact |
 | --- | --- | --- |
-| Two artifact corrections | Review PR #71's added reproduction guide and replacement environment-file identity; Rachel records recheck against the integrated revision | Hector / Rachel |
+| Two artifact corrections | **Done December 1:** PR #71 merged; Rachel's recheck against the integrated revision passed 22/22 | Hector / Rachel |
 | Receipt versus replacement lineage | PR #71's manifest uses `9bc9eff8…` for the current 29-byte `environment-check.txt`, but the historical rerun receipt still records `f85aac30…` for the unavailable original 302-byte file. Preserve both histories; explicitly explain the replacement and record reviewer acceptance | Hector / Rachel |
 | Conditional environment | Resolve the Python 3.13.2 versus 3.13.5 reproduction prerequisite; matching predictions alone does not close the exact-version condition. Any rerun requires separately authorized work | Hector / team |
-| Verification narrative | Rachel's text says Linux refit MAE 1169.00, while the saved receipt note says 1167.52. Reconcile platform/run provenance rather than assert that every Linux refit must differ | Rachel |
+| Verification narrative | **Done December 1 (PR #70):** the receipt note names the refit platform (Darwin arm64, MAE 1167.52, exact match); Linux gives 1169.00 because column sampling differs between builds, same decision | Rachel |
 | Gate-wide readiness | Record the actual disposition of any remaining Gates 1–3 conditions, candidate endorsement and Gate 4 outcome | Team |
 | Model limitations | Carry high-loss underprediction, anonymous predictors, unverified filing-time lineage, unknown time/group structure, prior EDA exposure and absent repeated-seed stability into final results | Team / Advisor |
 

@@ -2,17 +2,19 @@
 
 **Status: DRAFT — decision and presentation pending.** Prepared November 29, 2026 by Gechleng Lim (Leng) for [issue #49](https://github.com/Break-Through-Tech/Allstate-1C-predicting-auto-claims-severity/issues/49). Local documentation approval is not team gate approval. No signature, attendance, dissent, presentation or board action is inferred.
 
+**Update, December 2, 2026 (Rachel Cheung, with Leng's agreement):** PRs #69–#71 were merged on December 1 (main `e3ce886838cbef27c1b4c1ca492e72d18e0d52b7`), and Rachel's integrated recheck passed **22/22**. Only those items are updated below; the gate decision is still pending.
+
 **Documentation submission approval:** Leng explicitly reviewed and approved `november_handoff.md` and `gate4_signoff.md` in the November 29 Codex conversation, and authorized the final audit, commit, branch push and PR into `main`. This approves submission of these two files only. The gate responses below remain pending; issue #49 stays open for the actual presentation, approval and board-update evidence.
 
 Review the [October modeling handoff](november_handoff.md) alongside the existing bundle `october-gate4-hector-20261122-v1`. The current technical recommendation is **XGBoost A2-C03, depth 7**; its validation MAE is **1167.515314**, below both constants. Depth 8 failed the recorded CV keep rule and is not retained. The candidate recommendation remains provisional.
 
 ## Evidence to resolve before a gate decision
 
-- [ ] Review/integrate teammate PRs #69–#71 through the normal team process and record the exact integrated commit. The November 29 pre-commit recheck confirms all three remain open at the pinned heads in the handoff, without submitted reviews or issue discussion comments.
-- [ ] Rachel independently records the integrated artifact/model verification outcome; her saved receipt is currently 20/22. Hector's reported combined 22/22 is not her sign-off.
+- [x] Review/integrate teammate PRs #69–#71 through the normal team process and record the exact integrated commit. All three were merged December 1, 2026; integrated main commit `e3ce886838cbef27c1b4c1ca492e72d18e0d52b7`.
+- [x] Rachel independently records the integrated artifact/model verification outcome. Her receipt on main (`e3ce886838cbef27c1b4c1ca492e72d18e0d52b7`, PR #70) records **22/22 passed, no defects**: [verification_receipt.json](verification/verification_receipt.json).
 - [ ] Resolve the Python 3.13.2 versus approved 3.13.5 reproduction condition. Do not change the historical receipt to imply an exact environment match.
 - [ ] Document and review the replacement `environment-check.txt` lineage: old receipt hash `f85aac30…`, replacement hash `9bc9eff8…`; original file unavailable. Preserve both histories.
-- [ ] Reconcile Rachel's narrative/receipt refit MAE and platform provenance.
+- [x] Reconcile Rachel's narrative/receipt refit MAE and platform provenance. Done in PR #70: the receipt note now names the platform that ran the refit (Darwin arm64: MAE 1167.52, exact match). A Linux refit gives 1169.00 because XGBoost's column sampling differs between builds; the decision is the same.
 - [ ] Record the actual disposition of outstanding October Gates 1–3 conditions. The scoped November 12 Approach 2 acceptance is not blanket team gate approval.
 - [ ] Present the handoff to the team; record the actual decision, approvals, dissent and accepted/open risks below.
 
@@ -25,10 +27,10 @@ Leave the gate open while an unresolved split, leakage, scoring or reproducibili
 | Review date/time and timezone | Pending actual review |
 | Presentation/meeting link and attendance | Pending actual presentation |
 | Exact handoff commit reviewed | Leng approved the local deliverables for submission; the submitted PR head identifies the published revision. Team gate review is pending |
-| Integrated main commit reviewed | Pending teammate integration |
+| Integrated main commit reviewed | `e3ce886838cbef27c1b4c1ca492e72d18e0d52b7` (PRs #69–#71 merged December 1, 2026) |
 | Artifact Bundle ID | `october-gate4-hector-20261122-v1`; acceptance pending |
 | Reproduction identity | Snapshot `aeee7320e3283d7254684eabdf20ba95b28b9f8b`; `rerun/reproduction_receipt.json`; conditional |
-| Independent recheck identity and outcome | Pending; link exact receipt/commit |
+| Independent recheck identity and outcome | Rachel Cheung, December 1, 2026: **22/22 passed**, no defects; [receipt](verification/verification_receipt.json) at `e3ce886838cbef27c1b4c1ca492e72d18e0d52b7` |
 | Candidate / no-selection decision | Pending; technical recommendation A2-C03 |
 | Gate decision and reason | Pending; no PASS recorded |
 | Accepted limitations and unresolved risks | Pending explicit disposition; see handoff risk table |
