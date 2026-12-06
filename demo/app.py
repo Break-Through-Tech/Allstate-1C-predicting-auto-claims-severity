@@ -6,7 +6,17 @@ import gradio as gr
 import pandas as pd
 import xgboost as xgb
 
-# Find the saved model: next to this file (Hugging Face), or in the repo's Gate 3 folder (laptop).
+
+try:
+    import spaces
+
+    @spaces.GPU
+    def _zerogpu_placeholder():
+        """ZeroGPU Spaces need one GPU function to start. This one is never called."""
+        return None
+except ImportError:
+    pass
+
 HERE = Path(__file__).resolve().parent
 REPO_RUN = HERE.parent / "artifacts" / "october" / "gate 3" / "runs" / "xgboost-task4"
 FOLDER = HERE if (HERE / "initial_model.json").exists() else REPO_RUN
@@ -73,4 +83,4 @@ with gr.Blocks(title="Claim Severity Demo") as demo:
     cat80.change(show, inputs, outputs)
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.launch(ssr_mode=False)
